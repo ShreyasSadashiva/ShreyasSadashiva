@@ -1,5 +1,5 @@
 <!-- Header -->
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:1a1b27,100:7aa2f7&height=200&section=header&text=Shreyas%20Sadashiva%20Achary&fontSize=42&fontColor=ffffff&fontAlignY=38&desc=Data%20%26%20AI%20Engineer%20%C2%B7%20Dublin&descAlignY=58&descSize=18&animation=fadeIn" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:1a1b27,100:7aa2f7&height=200&section=header&text=Shreyas%20Sadashiva%20Achary&fontSize=42&fontColor=ffffff&fontAlignY=38&desc=Data%20and%20AI%20Engineer%20-%20Dublin&descAlignY=58&descSize=18" width="100%"/>
 
 <p align="center">
   <a href="https://github.com/ShreyasSadashiva">
