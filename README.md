@@ -109,10 +109,6 @@ class Shreyas:
   <img src="https://streak-stats.demolab.com?user=ShreyasSadashiva&theme=tokyonight&hide_border=true" />
 </p>
 
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=ShreyasSadashiva&theme=tokyo-night&hide_border=true&area=true" width="100%" />
-</p>
-
 <!-- Contribution snake: works after the GitHub Action in .github/workflows/snake.yml has run once -->
 <p align="center">
   <picture>
